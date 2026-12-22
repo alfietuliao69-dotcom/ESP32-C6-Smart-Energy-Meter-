@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use this firmware, hardware design, or research dataset, please cite it as below."
+title: "Design and Development of a Dual-Mode Smart Home System Integrating Local Wi-Fi Appliance Control and Manual Override with Per-Appliance and IoT-Based Central Energy Monitoring"
+version: 2.0.0
+date-released: 2026-12-23
+authors:
+  - family-names: "Tuliao"
+    given-names: "Alfie L."
+    affiliation: "Santo Tomas National High School, Isabela, Philippines"
+  - family-names: "Bucad"
+    given-names: "Michaela B."
+    affiliation: "Santo Tomas National High School, Isabela, Philippines"
+  - family-names: "Malenab"
+    given-names: "Kim Andrea L."
+    affiliation: "Santo Tomas National High School, Isabela, Philippines"
+  - family-names: "Pintucan"
+    given-names: "Jandi T."
+    affiliation: "Santo Tomas National High School, Isabela, Philippines"
+keywords:
+  - "ESP32-C6"
+  - "PZEM-004T"
+  - "Smart Energy Meter"
+  - "Edge IoT"
+  - "Captive Portal"
+  - "Post-Brownout Restart Interlock"
+  - "DS3231 RTC"
+license: "MIT"
